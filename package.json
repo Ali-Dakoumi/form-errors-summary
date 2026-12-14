@@ -1,0 +1,25 @@
+{
+  "name": "form-errors-summary",
+  "version": "0.1.0",
+  "description": "Normalize nested form errors into accessible summary items",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "LICENSE",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "npm test && node --check src/index.js && npm pack --dry-run"
+  },
+  "license": "MIT"
+}
